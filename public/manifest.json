@@ -1,0 +1,16 @@
+{
+  "name": "NetMeterPro — Real-Time Network Speedometer & Data Analytics",
+  "short_name": "NetMeterPro",
+  "description": "A GK Sky Product — Real-time Android status bar network speed indicator, per-app data usage tracker, 30-day analytics, and native PDF reports.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06090e",
+  "theme_color": "#00F2FE",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
