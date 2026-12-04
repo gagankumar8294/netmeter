@@ -645,6 +645,9 @@ export default function Home() {
             <Link href="/privacy" className="hover:text-cyan-300 transition-colors">
               Privacy Policy
             </Link>
+            <Link href="/terms" className="hover:text-cyan-300 transition-colors">
+              Terms of Service
+            </Link>
             <a href="https://gksky.in" target="_blank" rel="noopener noreferrer" className="hover:text-cyan-300 transition-colors">
               GK Sky (gksky.in)
             </a>
